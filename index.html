@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><center>
+    <div class="headings" id="heads">
+        <h1>This is the biggest font size heading(32px).</h1>
+        <h2>This is the bigger font size heading(24px-1.5em).</h2>
+        <h3>This is the big font size heading(18.72px-1.17em).</h3>
+        <h4>This is the mid-levelfont size heading(16px-1em).</h4>
+        <h5>This is the small font size heading(13.28px-0.8em).</h5>
+        <h6>This is the smallest font size heading(10.72px-0.67em).</h6>
+    </div>
+    <div class="tagstypes">
+        <p>paired tags: p,h1-h6,div,a</p>
+        <p>unpaired tags: img,input,video etc..</p>
+            <h1>semantic tags:Header,Footer,nav,article,main,section,aside,figure etc..</h1>
+            <h2>Non - semantic tags : div,span,etc...</h2>
+            <p>Other tags are Inline,Block,Inline-block.</p>
+    </div>
+    <div class="FormatTags">Hi,I am <strong>charan </strong><Mark>Andapalli</Mark><br>Iam a Recent <sup>btech</sup><sub>IT</sub><b>Graduate</b><hr>
+        <pre>           As Part of My <ins>Education Standards</ins> <i>I Also Learnt <em>React,</em><u>Java Technologies </u>and <q>Data Analytics</q> <strike>Fundamentals</strike>&</i><big> Web Development</big><small> as for Front End role. </small></pre>.
+    </div>
+    <div class="Attributes">
+        <h1 class="co" id="re" style="color: blueviolet;" title="This is a Core Attributes">Core Attributes:Id,Class,Style,Title.</h1>
+        <h1 dir="rtl">Internationalisation -> dir_values:ltr,rtl,auto & lang </h1>
+        <h1>Generic Attributes:src,alt,width,height,href,</h1>
+        <img src="./IMG_20240418_092244.jpg" alt="Prabhasss" width="400" height="300">
+        <h2 translate="yes" contenteditable="True">Global Attributes:Translate,content Editable & all core Attributes in Html5.</h2><p>Event Attributes : Onclick,OnChange,OnStorage...etc.</p>
+    </div>
+    <div class="anchor">
+        <a href="https://www.google.com/" target="_blank">Googlee</a>
+        <a href="#heads">Go to top</a>
+        <p>Target values:_self,_parent,_top,_blank & <strong>blue:Unvisited,purple:visited,red:Active</strong>.</p>
+    </div>
+    <div class="marque">
+        <marquee behavior="alternate" direction="right" loop scrollamount="20"><h1>behavior:scroll,alternate,slide & scrollamount:speed of element(Default:6).</h1>
+        </marquee></div>
+        <div class="lists">
+        <ul type="circle">
+            <li>list-style:none</li>
+            <li>type:disc(Default),circle,square,none</li>
+        </ul>
+        <ol type="A">
+            <li>type:1(Default),A,a,i,I</li>
+            <li>start:1(Default),Any Number for Starting.</li>
+        </ol>
+        <dl>
+            <dt>Fruits
+                <dd>Apple</dd>
+                <dd>Banana</dd>
+                <dd>Custard</dd>
+            </dt>
+        </dl>
+    </div>
+    <div class="tables">
+        <table border="2" cellspacing="1" cellpadding="5">
+            <tr><thead>Table data</thead><th>sno</th>
+               <td>1</td>
+               <td>2</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <th>age</th>
+                <td>12</td>
+                <td colspan="2">
+                    <table border="2">
+                        <tr>
+                            <td>2</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>3</td>
+                        </tr>
+                    </table>
+                </td>
+               
+            </tr>
+            <tr>
+                <th>cgpa</th>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+        </table>
+    </div>
+    <div class="forms">
+       <form action="" method="get">
+        <input type="text" name="" id="" placeholder="Enter name" value="" required minlength="20" maxlength="100" min="10" max="50" autocomplete="off" autocapitalize="yes" autocorrect="on" autofocus/>
+        <input type="email" name="" id="" placeholder="enter mail"/>
+        <input type="password" name="" id="" placeholder="enter password"/>
+        <input type="number" name="" id="" placeholder="enter a number"/>
+        <input type="tel" name="" id="" placeholder="enter phn number"/>
+        <input type="radio" name="" id=""  >male</input>
+         <input type="radio" name="" id=""  >female</input>
+        <input type="checkbox" name="" id="">check me out</input>
+        <button type="button" value="" placeholder="click me">click</button>
+        <button type="submit" value="">submit</button>
+        <button type="reset" value="">reset</button>
+        <input type="search" name="" id="" placeholder="Search" readonly/>
+        <input type="date" name="" id=""/>
+        <input type="time" name="" id=""/>
+        <input type="week" name="" id=""/>
+        <input type="month" name="" id=""/>
+        <input type="color" name="" id=""/>
+        <input type="image" src="" alt="" />
+        <input type="file" name="" id=""/>
+        <input type="url" name="" id="" placeholder="enter url details"/>
+        <input type="range" name="" id=""/>
+        <select>
+            <optgroup >Bike</optgroup>
+            <option>Glamour</option>
+            <option>tvs</option>
+            <optgroup>Car</optgroup>
+            <option>Benz</option>
+            <option>Audi</option>
+        </select>
+        </form>
+    </div>
+    <audio src="" controls loop autoplay muted></audio>
+    <video src="" controls loop autoplay muted></video>
+    <iframe src="./iframe.html" frameborder="2" width="500" height="500"></iframe>
+    </center>  
+</body>
+</html>
